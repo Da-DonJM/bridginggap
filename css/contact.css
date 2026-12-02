@@ -1,0 +1,570 @@
+
+/* =====================================================
+   BRIDGING GAP INSURANCE AGENCY
+   CONTACT PAGE STYLESHEET
+   File: css/contact.css
+===================================================== */
+
+
+/* =====================================================
+   1. CONTACT SECTION
+===================================================== */
+
+.corporate-page .contact-section {
+    width: 100%;
+    padding: 75px 0;
+    background: #F5F7F8;
+}
+
+.corporate-page .contact-section .container {
+    width: 100%;
+}
+
+
+/* =====================================================
+   2. MAIN TWO-COLUMN LAYOUT
+   Equal width and equal height
+===================================================== */
+
+.corporate-page .contact-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    align-items: stretch;
+    width: 100%;
+}
+
+
+/* =====================================================
+   3. LEFT COLUMN - CONTACT INFORMATION
+===================================================== */
+
+.corporate-page .contact-information {
+    width: 100%;
+    min-width: 0;
+    min-height: 100%;
+    max-width: none;
+    padding: 35px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background: #FFFFFF;
+    border: 1px solid #DDE3E7;
+    border-radius: 12px;
+}
+
+.corporate-page .contact-information .section-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #217D91;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.corporate-page .contact-information h2 {
+    margin: 5px 0 18px;
+    color: #073B5C;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.corporate-page .contact-information > p {
+    max-width: 100%;
+    margin: 0 0 25px;
+    color: #526574;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   4. CONTACT DETAILS
+===================================================== */
+
+.corporate-page .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    margin-top: 15px;
+}
+
+.corporate-page .contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    width: 100%;
+    min-width: 0;
+
+    color: #073B5C;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+
+    transition: color 0.2s ease;
+}
+
+.corporate-page .contact-detail:hover {
+    color: #217D91;
+}
+
+.corporate-page .contact-detail span:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+
+/* CONTACT ICONS */
+
+.corporate-page .contact-detail-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+
+    border: 1px solid #D6E7EA;
+    border-radius: 50%;
+
+    background: #E6F1F3;
+    color: #217D91;
+
+    font-size: 17px;
+}
+
+
+/* LOCATION */
+
+.corporate-page .contact-information .contact-location {
+    margin: 30px 0 0;
+    padding-top: 18px;
+
+    border-top: 1px solid #DDE3E7;
+
+    color: #647481;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   5. RIGHT COLUMN - ENQUIRY FORM CARD
+===================================================== */
+
+.corporate-page .contact-form-card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 35px;
+
+    background: #FFFFFF;
+    border: 1px solid #DDE3E7;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 22px rgba(7, 59, 92, 0.06);
+}
+
+
+/* FORM INTRODUCTION */
+
+.corporate-page .contact-form-heading {
+    margin-bottom: 25px;
+}
+
+.corporate-page .contact-form-heading .section-label {
+    display: inline-block;
+    color: #217D91;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.corporate-page .contact-form-heading h2 {
+    margin: 9px 0;
+    color: #073B5C;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.corporate-page .contact-form-heading p {
+    margin: 0;
+    color: #647481;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   6. FORM FIELDS
+===================================================== */
+
+.corporate-page .contact-form-group {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 18px;
+}
+
+.corporate-page .contact-form-group label {
+    display: block;
+    margin-bottom: 8px;
+
+    color: #263746;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.corporate-page .contact-form-group label span,
+.corporate-page .sending-method legend span {
+    color: #C44B4B;
+}
+
+
+/* INPUTS, SELECT AND TEXTAREA */
+
+.corporate-page .contact-form-group input,
+.corporate-page .contact-form-group select,
+.corporate-page .contact-form-group textarea {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+
+    padding: 12px 14px;
+
+    border: 1px solid #DDE3E7;
+    border-radius: 6px;
+
+    background: #FFFFFF;
+    color: #263746;
+
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+
+    box-sizing: border-box;
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* TEXTAREA */
+
+.corporate-page .contact-form-group textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+
+/* PLACEHOLDER */
+
+.corporate-page .contact-form-group input::placeholder,
+.corporate-page .contact-form-group textarea::placeholder {
+    color: #9AA6AE;
+    opacity: 1;
+}
+
+
+/* INPUT FOCUS */
+
+.corporate-page .contact-form-group input:focus,
+.corporate-page .contact-form-group select:focus,
+.corporate-page .contact-form-group textarea:focus {
+    border-color: #217D91;
+    box-shadow: 0 0 0 3px rgba(33, 125, 145, 0.12);
+}
+
+
+/* EMAIL AND PHONE ROW */
+
+.corporate-page .contact-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+
+/* =====================================================
+   7. PREFERRED SENDING METHOD
+===================================================== */
+
+.corporate-page .sending-method {
+    width: 100%;
+    margin: 5px 0 22px;
+    padding: 0;
+    border: 0;
+}
+
+.corporate-page .sending-method legend {
+    margin-bottom: 12px;
+    padding: 0;
+
+    color: #263746;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* SENDING OPTIONS */
+
+.corporate-page .sending-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+}
+
+
+/* INDIVIDUAL OPTION */
+
+.corporate-page .sending-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    min-width: 0;
+    padding: 14px;
+
+    border: 1px solid #DDE3E7;
+    border-radius: 7px;
+
+    background: #FFFFFF;
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.corporate-page .sending-option:hover {
+    border-color: #217D91;
+}
+
+
+/* RADIO BUTTON */
+
+.corporate-page .sending-option input {
+    width: 17px;
+    height: 17px;
+    min-width: 17px;
+    margin: 0;
+
+    accent-color: #217D91;
+    cursor: pointer;
+}
+
+
+/* SELECTED OPTION */
+
+.corporate-page .sending-option:has(input:checked) {
+    border-color: #217D91;
+    background: #EFF7F8;
+}
+
+
+/* OPTION TEXT */
+
+.corporate-page .sending-option-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.corporate-page .sending-option-content strong {
+    color: #073B5C;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.corporate-page .sending-option-content small {
+    color: #647481;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   8. SUBMIT BUTTON
+===================================================== */
+
+.corporate-page .contact-submit-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 49px;
+
+    padding: 13px 20px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #073B5C;
+    color: #FFFFFF;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.corporate-page .contact-submit-btn:hover {
+    background: #0D5278;
+    transform: translateY(-1px);
+}
+
+.corporate-page .contact-submit-btn:focus-visible {
+    outline: 3px solid rgba(33, 125, 145, 0.3);
+    outline-offset: 3px;
+}
+
+
+/* FORM NOTE */
+
+.corporate-page .contact-form-note {
+    margin: 12px 0 0;
+
+    color: #647481;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* =====================================================
+   9. TABLET RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .corporate-page .contact-section {
+        padding: 55px 0;
+    }
+
+    .corporate-page .contact-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .corporate-page .contact-information {
+        padding: 25px;
+    }
+
+    .corporate-page .contact-form-card {
+        padding: 25px;
+    }
+
+    .corporate-page .contact-information h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* =====================================================
+   10. MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .corporate-page .contact-section {
+        padding: 40px 0;
+    }
+
+    .corporate-page .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .corporate-page .contact-information {
+        min-height: auto;
+        padding: 25px 20px;
+    }
+
+    .corporate-page .contact-information h2 {
+        font-size: 25px;
+    }
+
+    .corporate-page .contact-form-card {
+        height: auto;
+        padding: 25px 20px;
+    }
+
+    .corporate-page .contact-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .corporate-page .sending-options {
+        grid-template-columns: 1fr;
+    }
+
+    .corporate-page .contact-details {
+        gap: 17px;
+    }
+
+}
+
+
+/* =====================================================
+   11. SMALL MOBILE SCREENS
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .corporate-page .contact-information {
+        padding: 20px 16px;
+    }
+
+    .corporate-page .contact-form-card {
+        padding: 20px 16px;
+    }
+
+    .corporate-page .contact-detail {
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .corporate-page .contact-detail-icon {
+        width: 39px;
+        height: 39px;
+        min-width: 39px;
+    }
+
+    .corporate-page .contact-information h2 {
+        font-size: 22px;
+    }
+
+}

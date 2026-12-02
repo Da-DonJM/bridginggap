@@ -1,0 +1,1405 @@
+
+/* =========================================================
+   BRIDGING GAP INSURANCE AGENCY
+   CORPORATE INSURANCE PAGE
+   Corporate page stylesheet
+   Works with the shared css/style.css
+   ========================================================= */
+
+
+/* =========================================================
+   1. CORPORATE PAGE VARIABLES
+   ========================================================= */
+
+.corporate-page {
+    --corp-primary: #073B5C;
+    --corp-primary-dark: #052C45;
+    --corp-primary-light: #0D5278;
+
+    --corp-secondary: #217D91;
+    --corp-secondary-light: #E6F1F3;
+
+    --corp-background: #F5F7F8;
+    --corp-white: #FFFFFF;
+
+    --corp-text: #263746;
+    --corp-muted: #647481;
+
+    --corp-border: #DDE3E7;
+
+    --corp-shadow:
+        0 4px 16px rgba(7, 59, 92, 0.055);
+
+    --corp-shadow-hover:
+        0 12px 28px rgba(7, 59, 92, 0.10);
+}
+
+
+/* =========================================================
+   2. PAGE BASE
+   ========================================================= */
+
+.corporate-page {
+    background: var(--corp-white);
+    color: var(--corp-text);
+}
+
+.corporate-page main {
+    width: 100%;
+    overflow: hidden;
+}
+
+.corporate-page .container {
+    width: min(92%, 1180px);
+    margin-inline: auto;
+}
+
+.corporate-page h1,
+.corporate-page h2,
+.corporate-page h3,
+.corporate-page h4 {
+    color: var(--corp-primary);
+    line-height: 1.3;
+}
+
+.corporate-page p {
+    color: var(--corp-muted);
+    line-height: 1.8;
+}
+
+.corporate-page img {
+    max-width: 100%;
+}
+
+
+/* =========================================================
+   3. SHARED HEADER AND NAVIGATION
+   Preserve the main stylesheet's header layout.
+   ========================================================= */
+
+.corporate-page .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #FFFFFF;
+}
+
+/* Protect the logo from broad image rules */
+
+.corporate-page .site-header .header-container {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.corporate-page .site-header .logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.corporate-page .site-header .logo img {
+    display: block;
+    width: auto;
+    max-width: 190px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.corporate-page .main-nav {
+    display: flex;
+    align-items: center;
+}
+
+.corporate-page .main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+}
+
+.corporate-page .main-nav a {
+    transition:
+        color 0.25s ease,
+        text-shadow 0.25s ease;
+}
+
+.corporate-page .main-nav a:hover,
+.corporate-page .main-nav a.active {
+    color: var(--corp-secondary);
+    text-shadow: 0 0 10px rgba(33, 125, 145, 0.16);
+}
+
+.corporate-page .dropdown-menu a:hover {
+    background: var(--corp-secondary-light);
+    padding-left: 17px;
+}
+
+
+/* =========================================================
+   4. CORPORATE PAGE HERO
+   Actual HTML selector: .page-hero
+   ========================================================= */
+
+.corporate-page .page-hero {
+    position: relative;
+    overflow: hidden;
+
+    padding: 76px 0 72px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            125deg,
+            #F5F8FA 0%,
+            #EDF3F5 55%,
+            #E8F1F3 100%
+        );
+}
+
+.corporate-page .page-hero::before {
+    content: "";
+    position: absolute;
+
+    width: 340px;
+    height: 340px;
+
+    top: -190px;
+    right: -100px;
+
+    border-radius: 50%;
+    background: rgba(33, 125, 145, 0.055);
+
+    pointer-events: none;
+}
+
+.corporate-page .page-hero::after {
+    content: "";
+    position: absolute;
+
+    width: 260px;
+    height: 260px;
+
+    bottom: -170px;
+    left: -100px;
+
+    border-radius: 50%;
+    background: rgba(7, 59, 92, 0.035);
+
+    pointer-events: none;
+}
+
+.corporate-page .page-hero .container {
+    position: relative;
+    z-index: 1;
+
+    max-width: 850px;
+}
+
+.corporate-page .page-hero .section-label {
+    margin-bottom: 12px;
+}
+
+.corporate-page .page-hero h1 {
+    max-width: 850px;
+    margin: 0 auto 16px;
+
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    letter-spacing: -0.6px;
+}
+
+.corporate-page .page-hero p {
+    max-width: 740px;
+    margin: 0 auto;
+
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* Centre the two hero buttons */
+
+.corporate-page .page-hero .hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.corporate-page .page-hero .hero-actions .btn {
+    min-height: 46px;
+    padding: 12px 22px;
+}
+
+
+/* =========================================================
+   5. SECTION SPACING AND HEADINGS
+   Actual HTML selector: .section-header
+   ========================================================= */
+
+.corporate-page .section {
+    padding: 72px 0;
+}
+
+.corporate-page .section-light {
+    background: var(--corp-background);
+}
+
+.corporate-page .section-header {
+    max-width: 760px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+.corporate-page .section-header .section-label {
+    margin-bottom: 10px;
+}
+
+.corporate-page .section-header h2 {
+    margin-bottom: 13px;
+    font-size: clamp(23px, 3vw, 31px);
+    font-weight: 700;
+}
+
+.corporate-page .section-header h3 {
+    margin-bottom: 10px;
+    font-size: clamp(19px, 2.3vw, 23px);
+    font-weight: 700;
+}
+
+.corporate-page .section-header p {
+    max-width: 720px;
+    margin: 0 auto;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Product category headings */
+
+.corporate-page #corporate-solutions > .container > .section-header:not(:first-child) {
+    margin-top: 52px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   6. INTRODUCTION / ABOUT SECTION
+   Actual HTML selectors:
+   .about-grid, .about-content, .about-image
+   ========================================================= */
+
+.corporate-page .about-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    align-items: center;
+    gap: 48px;
+}
+
+.corporate-page .about-content {
+    min-width: 0;
+}
+
+.corporate-page .about-content .section-label {
+    margin-bottom: 10px;
+}
+
+.corporate-page .about-content h2 {
+    margin-bottom: 17px;
+
+    font-size: clamp(24px, 3vw, 31px);
+    font-weight: 700;
+}
+
+.corporate-page .about-content p {
+    margin-bottom: 14px;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.corporate-page .about-content .btn {
+    margin-top: 5px;
+}
+
+.corporate-page .about-image {
+    width: 100%;
+    min-width: 0;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+    background: #EAF0F2;
+    box-shadow: var(--corp-shadow);
+}
+
+.corporate-page .about-image img {
+    display: block;
+
+    width: 100%;
+    height: 360px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 14px;
+}
+
+
+/* =========================================================
+   7. INSURANCE PRODUCT GRID
+   Works with .grid.grid-2 in the supplied HTML.
+
+   2 cards: two centred columns
+   3 cards: three columns
+   4 cards: two columns
+   5 cards: three + two centred
+   6 cards: three columns
+   ========================================================= */
+
+.corporate-page .grid.grid-2 {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 23px;
+
+    width: 100%;
+    margin-inline: auto;
+
+    align-items: stretch;
+}
+
+/* Two cards */
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(2):last-child) {
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    max-width: 980px;
+}
+
+/* Three cards */
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(3):last-child) {
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    max-width: 1180px;
+}
+
+/* Four cards */
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(4):last-child) {
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    max-width: 1000px;
+}
+
+/* Five cards */
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child) {
+    grid-template-columns:
+        repeat(6, minmax(0, 1fr));
+
+    max-width: 1180px;
+}
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child) > .card {
+    grid-column: span 2;
+}
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child)
+> .card:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child)
+> .card:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+/* Six cards */
+
+.corporate-page .grid.grid-2:has(> .card:nth-child(6):last-child) {
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    max-width: 1180px;
+}
+
+
+/* =========================================================
+   8. INSURANCE PRODUCT CARDS
+   ========================================================= */
+
+.corporate-page .card {
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.corporate-page #corporate-solutions .card {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    padding: 27px;
+
+    background: var(--corp-white);
+
+    border: 1px solid var(--corp-border);
+    border-radius: 13px;
+
+    box-shadow: var(--corp-shadow);
+
+    transition:
+        transform 0.28s ease,
+        box-shadow 0.28s ease,
+        border-color 0.28s ease;
+}
+
+/* Subtle top accent */
+
+.corporate-page #corporate-solutions .card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: var(--corp-secondary);
+
+    transition: width 0.28s ease;
+}
+
+.corporate-page #corporate-solutions .card:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(33, 125, 145, 0.35);
+    box-shadow: var(--corp-shadow-hover);
+}
+
+.corporate-page #corporate-solutions .card:hover::before {
+    width: 100%;
+}
+
+.corporate-page #corporate-solutions .card-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.corporate-page #corporate-solutions .card h3 {
+    margin: 17px 0 11px;
+
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+.corporate-page #corporate-solutions .card p {
+    margin: 0;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   9. PRODUCT ICONS
+   ========================================================= */
+
+.corporate-page .solution-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+
+    border: 1px solid #D9E8E9;
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #EAF3F4,
+            #F5F8F8
+        );
+
+    font-size: 27px;
+    line-height: 1;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease;
+}
+
+.corporate-page #corporate-solutions .card:hover .solution-icon {
+    transform: translateY(-3px);
+    background: var(--corp-secondary-light);
+}
+
+
+/* =========================================================
+   10. RISK MANAGEMENT AND COVER CARDS
+   These sections use .grid.grid-2 outside
+   #corporate-solutions.
+   ========================================================= */
+
+.corporate-page main > .section:not(#corporate-solutions) .grid.grid-2 .card {
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    padding: 25px;
+
+    background: #FFFFFF;
+
+    border: 1px solid var(--corp-border);
+    border-radius: 12px;
+
+    box-shadow: var(--corp-shadow);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.corporate-page main > .section:not(#corporate-solutions)
+.grid.grid-2 .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(33, 125, 145, 0.3);
+    box-shadow: var(--corp-shadow-hover);
+}
+
+.corporate-page main > .section:not(#corporate-solutions)
+.grid.grid-2 .card h3 {
+    margin: 16px 0 10px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.corporate-page main > .section:not(#corporate-solutions)
+.grid.grid-2 .card p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   11. SHARED CARD ICONS
+   ========================================================= */
+
+.corporate-page main > .section:not(#corporate-solutions)
+.grid.grid-2 .solution-icon {
+    width: 54px;
+    height: 54px;
+    flex-basis: 54px;
+    font-size: 24px;
+}
+
+
+/* =========================================================
+   12. BUTTONS
+   Use shared button colours from style.css.
+   ========================================================= */
+
+.corporate-page .btn {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.corporate-page .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(7, 59, 92, 0.14);
+}
+
+.corporate-page .btn-primary:hover {
+    background: var(--corp-secondary);
+    color: #FFFFFF;
+}
+
+.corporate-page .btn-outline:hover {
+    background: var(--corp-primary);
+    color: #FFFFFF;
+}
+
+
+/* =========================================================
+   13. GENERAL CONTENT AND TEXT
+   ========================================================= */
+
+.corporate-page .card h3,
+.corporate-page .card p {
+    overflow-wrap: break-word;
+}
+
+.corporate-page .card ul {
+    padding-left: 20px;
+}
+
+.corporate-page .card li {
+    margin-bottom: 8px;
+    color: var(--corp-muted);
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   14. FOOTER
+   Preserve shared footer styling.
+   ========================================================= */
+
+.corporate-page .site-footer {
+    position: relative;
+}
+
+.corporate-page .site-footer .footer-logo img {
+    width: auto;
+    max-width: 190px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.corporate-page .footer-contact-item {
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   15. WHATSAPP BUTTON
+   Preserve shared appearance and positioning.
+   ========================================================= */
+
+.corporate-page .whatsapp-float {
+    z-index: 999;
+}
+
+
+/* =========================================================
+   16. ACCESSIBILITY
+   ========================================================= */
+
+.corporate-page a:focus-visible,
+.corporate-page button:focus-visible {
+    outline: 3px solid rgba(33, 125, 145, 0.65);
+    outline-offset: 4px;
+}
+
+.corporate-page .card:focus-within {
+    border-color: var(--corp-secondary);
+}
+
+
+/* =========================================================
+   17. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 992px) {
+
+    .corporate-page .section {
+        padding: 60px 0;
+    }
+
+    .corporate-page .about-grid {
+        gap: 30px;
+    }
+
+    .corporate-page .grid.grid-2 {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    /* Two cards */
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(2):last-child) {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    /* Three cards: two + one centred */
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(3):last-child) {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(3):last-child)
+    > .card:last-child {
+        grid-column: 1 / -1;
+        width: min(100%, 460px);
+        justify-self: center;
+    }
+
+    /* Four cards */
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(4):last-child) {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    /* Five cards: two + two + one centred */
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child) {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child)
+    > .card {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child)
+    > .card:last-child {
+        grid-column: 1 / -1;
+        width: min(100%, 460px);
+        justify-self: center;
+    }
+
+    /* Six cards */
+
+    .corporate-page .grid.grid-2:has(> .card:nth-child(6):last-child) {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================================
+   18. MOBILE RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .corporate-page .site-header .header-container {
+        min-height: 70px;
+    }
+
+    .corporate-page .site-header .logo img {
+        height: 47px;
+        max-width: 155px;
+    }
+
+    .corporate-page .section {
+        padding: 50px 0;
+    }
+
+    .corporate-page .page-hero {
+        padding: 52px 0 48px;
+    }
+
+    .corporate-page .page-hero h1 {
+        font-size: clamp(27px, 6vw, 34px);
+    }
+
+    .corporate-page .page-hero p {
+        font-size: 14px;
+    }
+
+    .corporate-page .page-hero .hero-actions {
+        gap: 10px;
+    }
+
+    .corporate-page .page-hero .hero-actions .btn {
+        padding: 12px 16px;
+    }
+
+    .corporate-page .section-header {
+        margin-bottom: 27px;
+    }
+
+    .corporate-page .section-header h2 {
+        font-size: 24px;
+    }
+
+    .corporate-page #corporate-solutions > .container >
+    .section-header:not(:first-child) {
+        margin-top: 40px;
+        margin-bottom: 22px;
+    }
+
+    /* Stack the introduction */
+
+    .corporate-page .about-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+
+    .corporate-page .about-content h2 {
+        font-size: 25px;
+    }
+
+    .corporate-page .about-image img {
+        height: 290px;
+    }
+
+    /* Stack all card layouts */
+
+    .corporate-page .grid.grid-2,
+    .corporate-page .grid.grid-2:has(> .card:nth-child(2):last-child),
+    .corporate-page .grid.grid-2:has(> .card:nth-child(3):last-child),
+    .corporate-page .grid.grid-2:has(> .card:nth-child(4):last-child),
+    .corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child),
+    .corporate-page .grid.grid-2:has(> .card:nth-child(6):last-child) {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        gap: 16px;
+    }
+
+    .corporate-page .grid.grid-2 > .card,
+    .corporate-page .grid.grid-2:has(> .card:nth-child(5):last-child)
+    > .card,
+    .corporate-page .grid.grid-2:has(> .card:nth-child(3):last-child)
+    > .card:last-child {
+        grid-column: auto;
+        width: 100%;
+        justify-self: stretch;
+    }
+
+    .corporate-page #corporate-solutions .card {
+        padding: 23px;
+    }
+
+    .corporate-page #corporate-solutions .card h3 {
+        font-size: 16px;
+    }
+
+    .corporate-page .solution-icon {
+        width: 53px;
+        height: 53px;
+        flex-basis: 53px;
+        font-size: 24px;
+    }
+}
+
+
+/* =========================================================
+   19. SMALL MOBILE DEVICES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .corporate-page .container {
+        width: calc(100% - 32px);
+    }
+
+    .corporate-page .page-hero {
+        padding: 43px 0;
+    }
+
+    .corporate-page .page-hero h1 {
+        font-size: 27px;
+    }
+
+    .corporate-page .page-hero .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .corporate-page .page-hero .hero-actions .btn {
+        width: 100%;
+    }
+
+    .corporate-page .about-image img {
+        height: 245px;
+    }
+
+    .corporate-page #corporate-solutions .card {
+        padding: 21px;
+    }
+
+    .corporate-page .section-header h2 {
+        font-size: 22px;
+    }
+}
+
+
+/* =========================================================
+   20. REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .corporate-page *,
+    .corporate-page *::before,
+    .corporate-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* =========================================
+   PROFESSIONAL CONTACT FORM
+========================================= */
+
+.contact-form-card {
+    width: 100%;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e1e7eb;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(7, 59, 92, 0.07);
+}
+
+.contact-form-heading {
+    margin-bottom: 27px;
+}
+
+.contact-form-heading h2 {
+    margin: 8px 0;
+    color: #073B5C;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.contact-form-heading p {
+    color: #647481;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.contact-form-group {
+    width: 100%;
+    margin-bottom: 19px;
+}
+
+.contact-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #263746;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-form-group label span,
+.sending-method legend span {
+    color: #c44b4b;
+}
+
+.contact-form-group input,
+.contact-form-group select,
+.contact-form-group textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #d5dee4;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #263746;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.contact-form-group input,
+.contact-form-group select {
+    min-height: 47px;
+}
+
+.contact-form-group textarea {
+    min-height: 125px;
+    resize: vertical;
+}
+
+.contact-form-group input::placeholder,
+.contact-form-group textarea::placeholder {
+    color: #9aa6ae;
+}
+
+.contact-form-group input:focus,
+.contact-form-group select:focus,
+.contact-form-group textarea:focus {
+    border-color: #217D91;
+    box-shadow: 0 0 0 3px rgba(33, 125, 145, 0.12);
+}
+
+.contact-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+
+/* SENDING METHOD */
+
+.sending-method {
+    margin: 5px 0 23px;
+    padding: 0;
+    border: 0;
+}
+
+.sending-method legend {
+    margin-bottom: 12px;
+    color: #263746;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.sending-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.sending-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid #d5dee4;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sending-option:has(input:checked) {
+    border-color: #217D91;
+    background: #f0f7f8;
+}
+
+.sending-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #217D91;
+    flex-shrink: 0;
+}
+
+.sending-option-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sending-option-content strong {
+    color: #073B5C;
+    font-size: 14px;
+}
+
+.sending-option-content small {
+    color: #647481;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+
+/* SUBMIT BUTTON */
+
+.contact-submit-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 51px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #073B5C;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.contact-submit-btn:hover {
+    background: #0D5278;
+    transform: translateY(-1px);
+}
+
+.contact-form-note {
+    margin: 13px 0 0;
+    color: #87939C;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .contact-form-card {
+        padding: 23px 18px;
+    }
+
+    .contact-form-heading h2 {
+        font-size: 23px;
+    }
+
+    .contact-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .sending-options {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================
+   CONTACT PAGE - LIGHT PROFESSIONAL DESIGN
+========================================= */
+
+.corporate-page .contact-section {
+    background: #F5F7F8 !important;
+    padding: 75px 0;
+}
+
+.corporate-page .contact-information {
+    background: transparent !important;
+    padding: 20px 0;
+}
+
+.corporate-page .contact-information h2 {
+    color: #073B5C !important;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.corporate-page .contact-information > p {
+    color: #526574 !important;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* CONTACT DETAILS */
+
+.corporate-page .contact-details {
+    gap: 20px;
+}
+
+.corporate-page .contact-detail {
+    color: #073B5C !important;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.corporate-page .contact-detail:hover {
+    color: #217D91 !important;
+}
+
+.corporate-page .contact-detail-icon {
+    background: #E6F1F3 !important;
+    color: #217D91 !important;
+    border: 1px solid #D6E7EA;
+}
+
+.corporate-page .contact-location {
+    color: #647481 !important;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+/* FORM CARD */
+
+.corporate-page .contact-form-card {
+    background: #FFFFFF !important;
+    border: 1px solid #DDE3E7;
+    border-radius: 12px;
+    box-shadow: 0 5px 22px rgba(7, 59, 92, 0.06);
+}
+
+.corporate-page .contact-form-heading h2 {
+    color: #073B5C !important;
+}
+
+.corporate-page .contact-form-heading p {
+    color: #647481 !important;
+}
+
+.corporate-page .contact-form-group label,
+.corporate-page .sending-method legend {
+    color: #263746 !important;
+}
+
+.corporate-page .contact-form-group input,
+.corporate-page .contact-form-group select,
+.corporate-page .contact-form-group textarea {
+    background: #FFFFFF !important;
+    color: #263746 !important;
+    border: 1px solid #CDD7DE;
+}
+
+.corporate-page .contact-form-group input:focus,
+.corporate-page .contact-form-group select:focus,
+.corporate-page .contact-form-group textarea:focus {
+    border-color: #217D91;
+    box-shadow: 0 0 0 3px rgba(33, 125, 145, 0.12);
+}
+
+/* SENDING OPTIONS */
+
+.corporate-page .sending-option {
+    background: #FFFFFF;
+    border-color: #DDE3E7;
+}
+
+.corporate-page .sending-option-content strong {
+    color: #073B5C !important;
+}
+
+.corporate-page .sending-option-content small {
+    color: #647481 !important;
+}
+
+.corporate-page .sending-option:has(input:checked) {
+    background: #EFF7F8 !important;
+    border-color: #217D91;
+}
+
+/* SUBMIT BUTTON */
+
+.corporate-page .contact-submit-btn {
+    background: #073B5C;
+    color: #FFFFFF;
+}
+
+.corporate-page .contact-submit-btn:hover {
+    background: #0D5278;
+}
+
+.corporate-page .contact-form-note {
+    color: #647481 !important;
+}
+
+/* =========================================
+   CONTACT INFORMATION - IMPROVED DISTRIBUTION
+========================================= */
+
+.corporate-page .contact-information {
+    width: 100%;
+    max-width: 560px;
+}
+
+.corporate-page .contact-information h2 {
+    margin-bottom: 18px;
+    line-height: 1.35;
+}
+
+.corporate-page .contact-information > p {
+    max-width: 520px;
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+
+/* Arrange contact details vertically */
+
+.corporate-page .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* Each contact item gets consistent spacing */
+
+.corporate-page .contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    min-width: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Consistent icon sizing */
+
+.corporate-page .contact-detail-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #E6F1F3;
+    border: 1px solid #D6E7EA;
+}
+
+/* Keep email address readable */
+
+.corporate-page .contact-detail span:last-child {
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+/* Location spacing */
+
+.corporate-page .contact-location {
+    margin-top: 28px;
+    padding-top: 15px;
+    border-top: 1px solid #DDE3E7;
+    max-width: 100%;
+}
+
+/* Improve spacing between both columns */
+
+.corporate-page .contact-layout {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 65px;
+    align-items: center;
+}
+
+/* Mobile layout */
+
+@media (max-width: 900px) {
+
+    .corporate-page .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .corporate-page .contact-information {
+        max-width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   END OF CORPORATE PAGE STYLESHEET
+   ========================================================= */
