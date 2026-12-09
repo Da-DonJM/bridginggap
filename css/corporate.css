@@ -1403,3 +1403,93 @@
 /* =========================================================
    END OF CORPORATE PAGE STYLESHEET
    ========================================================= */
+
+/* =========================================================
+   20. MOBILE NAVIGATION FIX
+   Overrides desktop corporate navigation on small screens.
+   Keep this block at the very end of corporate.css.
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .corporate-page .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    /* Hide the menu until the hamburger is pressed. */
+    .corporate-page .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        align-items: stretch;
+        background: var(--white);
+        border-top: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+        padding: 12px 4% 20px;
+        z-index: 1001;
+    }
+
+    /* Show the menu only when navigation.js adds .active. */
+    .corporate-page .main-nav.active {
+        display: block;
+    }
+
+    .corporate-page .main-nav > ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .corporate-page .main-nav li {
+        width: 100%;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .corporate-page .main-nav a {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        padding: 13px 5px;
+        font-size: 14px;
+    }
+
+    .corporate-page .main-nav a.active::after {
+        display: none;
+    }
+
+    /* Insurance submenu stays collapsed until its parent is tapped. */
+    .corporate-page .main-nav .dropdown-menu {
+        position: static;
+        display: none;
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+        width: 100%;
+        min-width: 0;
+        padding: 5px 12px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        background: var(--background);
+    }
+
+    .corporate-page .main-nav .dropdown.open > .dropdown-menu {
+        display: block;
+    }
+
+    .corporate-page .main-nav .dropdown-menu a {
+        padding: 11px;
+        font-size: 13px;
+    }
+}
+
